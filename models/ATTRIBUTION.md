@@ -38,3 +38,47 @@ pieces such as the reload prop. Only the active pose is presented.
 | molotov | 3,898 | 4 |
 | pipebomb | 3,804 | 4 |
 | flare | 3,534 | 4 |
+
+## Campaign 04 - the infected cast
+
+All eight skinned meshes, the 14 clips, the pigments, scars, uniforms, enamel,
+teeth, eyes, contaminated skin and the shape library are original procedural
+Afterlight assets. No third-party model, texture, mocap, scan, copyrighted
+character or restricted distribution was used. Sources are the local original
+generators linked below. No separate third-party grant or source URL applies.
+The GLBs embed geometry (EXT_meshopt_compression) and inverse bind frames.
+The animation bank in shambler.glb is shared by all eight variants; material
+maps are likewise loaded only once per pool. The generator bakes finite-range 34-direction cavity shading into each mesh. The shared atlas contains face,
+canvas, skin and leather quadrants. Vertex colors carry the outfit pigments;
+a separate scalar attribute masks eye/throat/parasite signal lighting.
+
+| File in infected/ | Role | Source | Licence | Tris | WebP maps |
+| --- | --- | --- | --- | ---: | --- |
+| shambler.glb | Civilian coat + shared clip bank | [Atelier](../../scripts/generate_infected.mjs) | Original, project-owned | 9,224 | Shared |
+| sprinter.glb | Ragged tracksuit | Atelier | Original, project-owned | 8,640 | Shared |
+| armored.glb | Helmeted transit worker | Atelier | Original, project-owned | 9,410 | Shared |
+| pouncer.glb | Hood and pale eyes | Atelier | Original, project-owned | 9,060 | Shared |
+| spitter.glb | Phosphorescent throat | Atelier | Original, project-owned | 9,984 | Shared |
+| screamer.glb | Red vocal folds | Atelier | Original, project-owned | 10,280 | Shared |
+| brute.glb | Heavy silhouette | Atelier | Original, project-owned | 12,540 | Shared |
+| titan.glb | Exposed face, fractured ballast shoulder and back | Atelier | Original, project-owned | 17,272 | Shared |
+
+**Shared WebP maps** ([map source](../../scripts/generate_infected_maps.py)):
+patina.webp (1024 x 1024 sRGB), surface.webp (512 x 512 linear stain /
+roughness / grime; matte garment quads), relief.webp (512 x 512 tangent-space normal). The
+procedural normal and roughness relief is evaluated *after* deformation in
+the station shader. The bone pivots use the same BIND table as the drop rig.
+
+**Offline regeneration** is optional. Runtime loads the checked-in local GLBs
+and maps, with Three's bundled decoder (no CDN). The generation-only dependency
+meshoptimizer 0.24.0 (MIT, https://www.npmjs.com/package/meshoptimizer/v/0.24.0)
+need not be installed for testing, running or building the game. With Node and
+Python (NumPy 2, Pillow 13) available, run from the project root in PowerShell:
+
+```powershell
+npm install --prefix ./qa-screenshots/rig-tools --no-save --package-lock=false --ignore-scripts --no-audit --no-fund meshoptimizer@0.24.0
+$env:NODE_PATH = (Resolve-Path ./qa-screenshots/rig-tools/node_modules).Path
+python scripts/generate_infected_maps.py
+node scripts/generate_infected.mjs
+node scripts/verify_infected_rigs.mjs
+```

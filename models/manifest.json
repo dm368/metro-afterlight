@@ -1,0 +1,93 @@
+{
+  "infected": [
+    {
+      "id": "shambler",
+      "url": "./models/infected/shambler.glb",
+      "triangles": 9224,
+      "source": "scripts/generate_infected.mjs",
+      "origin": "original"
+    },
+    {
+      "id": "sprinter",
+      "url": "./models/infected/sprinter.glb",
+      "triangles": 8640,
+      "source": "scripts/generate_infected.mjs",
+      "origin": "original"
+    },
+    {
+      "id": "armored",
+      "url": "./models/infected/armored.glb",
+      "triangles": 9410,
+      "source": "scripts/generate_infected.mjs",
+      "origin": "original"
+    },
+    {
+      "id": "pouncer",
+      "url": "./models/infected/pouncer.glb",
+      "triangles": 9060,
+      "source": "scripts/generate_infected.mjs",
+      "origin": "original"
+    },
+    {
+      "id": "spitter",
+      "url": "./models/infected/spitter.glb",
+      "triangles": 9984,
+      "source": "scripts/generate_infected.mjs",
+      "origin": "original"
+    },
+    {
+      "id": "screamer",
+      "url": "./models/infected/screamer.glb",
+      "triangles": 10280,
+      "source": "scripts/generate_infected.mjs",
+      "origin": "original"
+    },
+    {
+      "id": "brute",
+      "url": "./models/infected/brute.glb",
+      "triangles": 12540,
+      "source": "scripts/generate_infected.mjs",
+      "origin": "original"
+    },
+    {
+      "id": "titan",
+      "url": "./models/infected/titan.glb",
+      "triangles": 17272,
+      "source": "scripts/generate_infected.mjs",
+      "origin": "original"
+    }
+  ],
+  "infectedClips": {
+    "source": "shambler",
+    "durations": {
+      "idle_twitch": 2.4,
+      "shamble": 1.04,
+      "sprint": 0.56,
+      "breach_drop_land": 1.15,
+      "vault": 0.7,
+      "attack_swipe": 0.8,
+      "stagger_hit": 0.48,
+      "stagger_shove": 0.68,
+      "crawl_crippled": 1.19,
+      "pounce_leap": 0.8,
+      "spit_launch": 1.1,
+      "scream_shriek": 2.5,
+      "brute_charge": 0.56,
+      "titan_smash_throw": 1.4
+    }
+  },
+  "infectedSurfaces": [
+    {
+      "url": "./models/infected/patina.webp",
+      "size": 1024
+    },
+    {
+      "url": "./models/infected/surface.webp",
+      "size": 512
+    },
+    {
+      "url": "./models/infected/relief.webp",
+      "size": 512
+    }
+  ]
+}
