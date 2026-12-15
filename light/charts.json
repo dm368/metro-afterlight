@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "generator": "scripts/bake_gi.mjs",
+  "encoding": "sqrt",
+  "atlasWidth": 1024,
+  "atlasHeight": 1024,
+  "samplesPerTexel": 64,
+  "bounces": 4,
+  "contactAoRadius": 0.65,
+  "irradianceScale": 2.358,
+  "specularScale": 2,
+  "sunDirection": [
+    -0.17018730911676608,
+    0.9210136728672046,
+    -0.35038563641687126
+  ],
+  "files": {
+    "irradiance": "./light/irradiance.webp",
+    "specular": "./light/specular.webp",
+    "contactAo": "./light/contact.bin.gz",
+    "probeVolume": "./light/volume.bin.gz"
+  },
+  "probeVolume": {
+    "layout": "ambient_cube_6x",
+    "dims": [
+      32,
+      16,
+      64
+    ],
+    "texDims": [
+      192,
+      16,
+      64
+    ],
+    "min": [
+      -8.6,
+      -1.2,
+      -27.5
+    ],
+    "max": [
+      8.6,
+      6.6,
+      25.5
+    ],
+    "scale": 6.3,
+    "guardBand": {
+      "platformMinY": 0.16,
+      "trackMinY": -1,
+      "outerWallLimitX": 8.32,
+      "platformHalfX": 4.6
+    }
+  },
+  "chartMeshNames": [
+    "PlatformFloor",
+    "PlatformSafetyEdges",
+    "PlatformUnderhangWalls",
+    "TrackBeds",
+    "OuterTrackWalls",
+    "StationVaults",
+    "NorthStairsAndLanding"
+  ],
+  "regions": [
+    {
+      "id": "platform_floor",
+      "meshName": "PlatformFloor",
+      "uMin": 0.008,
+      "vMin": 0.008,
+      "uMax": 0.11669,
+      "vMax": 0.59842
+    },
+    {
+      "id": "safety_edge_L",
+      "meshName": "PlatformSafetyEdges",
+      "uMin": 0.12019,
+      "vMin": 0.008,
+      "uMax": 0.13819,
+      "vMax": 0.59842
+    },
+    {
+      "id": "safety_edge_R",
+      "meshName": "PlatformSafetyEdges",
+      "uMin": 0.14169,
+      "vMin": 0.008,
+      "uMax": 0.15969,
+      "vMax": 0.59842
+    },
+    {
+      "id": "underhang_L",
+      "meshName": "PlatformUnderhangWalls",
+      "uMin": 0.008,
+      "vMin": 0.91866,
+      "uMax": 0.59842,
+      "vMax": 0.93666
+    },
+    {
+      "id": "underhang_R",
+      "meshName": "PlatformUnderhangWalls",
+      "uMin": 0.008,
+      "vMin": 0.94016,
+      "uMax": 0.59842,
+      "vMax": 0.95816
+    },
+    {
+      "id": "track_bed_L",
+      "meshName": "TrackBeds",
+      "uMin": 0.16319,
+      "vMin": 0.008,
+      "uMax": 0.22358,
+      "vMax": 0.59842
+    },
+    {
+      "id": "track_bed_R",
+      "meshName": "TrackBeds",
+      "uMin": 0.22708,
+      "vMin": 0.008,
+      "uMax": 0.28746,
+      "vMax": 0.59842
+    },
+    {
+      "id": "outer_wall_L",
+      "meshName": "OuterTrackWalls",
+      "uMin": 0.008,
+      "vMin": 0.69265,
+      "uMax": 0.59842,
+      "vMax": 0.7584
+    },
+    {
+      "id": "outer_wall_R",
+      "meshName": "OuterTrackWalls",
+      "uMin": 0.008,
+      "vMin": 0.7619,
+      "uMax": 0.59842,
+      "vMax": 0.82765
+    },
+    {
+      "id": "vault_central",
+      "meshName": "StationVaults",
+      "uMin": 0.29096,
+      "vMin": 0.008,
+      "uMax": 0.4332,
+      "vMax": 0.59842
+    },
+    {
+      "id": "vault_left",
+      "meshName": "StationVaults",
+      "uMin": 0.4367,
+      "vMin": 0.008,
+      "uMax": 0.52258,
+      "vMax": 0.59842
+    },
+    {
+      "id": "vault_right",
+      "meshName": "StationVaults",
+      "uMin": 0.52608,
+      "vMin": 0.008,
+      "uMax": 0.61196,
+      "vMax": 0.59842
+    },
+    {
+      "id": "north_stairs",
+      "meshName": "NorthStairsAndLanding",
+      "uMin": 0.8605,
+      "vMin": 0.008,
+      "uMax": 0.992,
+      "vMax": 0.1234
+    }
+  ],
+  "stats": {
+    "bvhTriangles": 92822,
+    "bvhNodes": 64769,
+    "validChartTexels": 482267,
+    "irradiance": {
+      "hdrScale": 2.358,
+      "maxVal": 2.2457,
+      "meanLum": 0.067,
+      "nonZeroRatio": 0.9554
+    },
+    "specular": {
+      "hdrScale": 2,
+      "maxVal": 1.0987,
+      "meanLum": 0.0386,
+      "nonZeroRatio": 0.9351
+    },
+    "probeMeanLum": 0.1019,
+    "probeMaxVal": 6,
+    "bakeTimeSeconds": 31.19
+  }
+}
