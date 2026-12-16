@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "generator": "scripts/bake_gi.mjs",
+  "encoding": "sqrt",
+  "atlasWidth": 1024,
+  "atlasHeight": 1024,
+  "samplesPerTexel": 64,
+  "bounces": 4,
+  "contactAoRadius": 0.65,
+  "irradianceScale": 2.275,
+  "specularScale": 2,
+  "sunDirection": [
+    0.8042411011481896,
+    0.508564225726061,
+    0.30750395043901363
+  ],
+  "files": {
+    "irradiance": "./light/05_vostok/irradiance.webp",
+    "specular": "./light/05_vostok/specular.webp",
+    "contactAo": "./light/05_vostok/contact.bin.gz",
+    "probeVolume": "./light/05_vostok/volume.bin.gz"
+  },
+  "probeVolume": {
+    "layout": "ambient_cube_6x",
+    "dims": [
+      32,
+      16,
+      64
+    ],
+    "texDims": [
+      192,
+      16,
+      64
+    ],
+    "min": [
+      -12,
+      0,
+      -30
+    ],
+    "max": [
+      12,
+      9.5,
+      30
+    ],
+    "scale": 6.3,
+    "guardBand": {
+      "platformMinY": 0.16,
+      "trackMinY": 0.12,
+      "outerWallLimitX": 11.82,
+      "platformHalfX": 12
+    }
+  },
+  "chartMeshNames": [
+    "PlatformFloor",
+    "Depot wall",
+    "Polar shed roof",
+    "Vostok:MeshStandardMaterial"
+  ],
+  "stationId": "05_vostok",
+  "sourceNames": [
+    "bay_-1_-24",
+    "bay_-1_-12",
+    "bay_-1_0",
+    "bay_-1_12",
+    "bay_-1_24",
+    "bay_1_-24",
+    "bay_1_-12",
+    "bay_1_0",
+    "bay_1_12",
+    "bay_1_24",
+    "brazier_0",
+    "brazier_1",
+    "brazier_2",
+    "brazier_3",
+    "searchlight",
+    "armored_cab",
+    "klaxon",
+    "threshold"
+  ],
+  "regions": [
+    {
+      "id": "floor",
+      "meshName": "PlatformFloor",
+      "uMin": 0.00977,
+      "vMin": 0.11914,
+      "uMax": 0.31445,
+      "vMax": 0.88086
+    },
+    {
+      "id": "west",
+      "meshName": "Depot wall",
+      "uMin": 0.33398,
+      "vMin": 0.11914,
+      "uMax": 0.40527,
+      "vMax": 0.88086
+    },
+    {
+      "id": "ceiling",
+      "meshName": "Polar shed roof",
+      "uMin": 0.51563,
+      "vMin": 0.11914,
+      "uMax": 0.66797,
+      "vMax": 0.88086
+    },
+    {
+      "id": "east",
+      "meshName": "Depot wall",
+      "uMin": 0.4248,
+      "vMin": 0.11914,
+      "uMax": 0.49609,
+      "vMax": 0.88086
+    },
+    {
+      "id": "ceiling",
+      "meshName": "Polar shed roof",
+      "uMin": 0.66797,
+      "vMin": 0.11914,
+      "uMax": 0.82031,
+      "vMax": 0.88086
+    },
+    {
+      "id": "catwalk",
+      "meshName": "Vostok:MeshStandardMaterial",
+      "uMin": 0.84289,
+      "vMin": 0.24863,
+      "uMax": 0.9198,
+      "vMax": 0.75137
+    }
+  ],
+  "stats": {
+    "bvhTriangles": 82390,
+    "bvhNodes": 57549,
+    "validChartTexels": 643453,
+    "irradiance": {
+      "hdrScale": 2.275,
+      "maxVal": 2.1669,
+      "meanLum": 0.1739,
+      "nonZeroRatio": 0.9995
+    },
+    "specular": {
+      "hdrScale": 2,
+      "maxVal": 1.343,
+      "meanLum": 0.1084,
+      "nonZeroRatio": 0.9994
+    },
+    "probeMeanLum": 0.2299,
+    "probeMaxVal": 6,
+    "bakeTimeSeconds": 145.21
+  }
+}

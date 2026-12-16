@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "generator": "scripts/bake_gi.mjs",
+  "encoding": "sqrt",
+  "atlasWidth": 1024,
+  "atlasHeight": 1024,
+  "samplesPerTexel": 64,
+  "bounces": 4,
+  "contactAoRadius": 0.65,
+  "irradianceScale": 2.678,
+  "specularScale": 2,
+  "sunDirection": [
+    0,
+    1,
+    0
+  ],
+  "files": {
+    "irradiance": "./light/02_zavodskaya/irradiance.webp",
+    "specular": "./light/02_zavodskaya/specular.webp",
+    "contactAo": "./light/02_zavodskaya/contact.bin.gz",
+    "probeVolume": "./light/02_zavodskaya/volume.bin.gz"
+  },
+  "probeVolume": {
+    "layout": "ambient_cube_6x",
+    "dims": [
+      32,
+      16,
+      64
+    ],
+    "texDims": [
+      192,
+      16,
+      64
+    ],
+    "min": [
+      -10.5,
+      -1.15,
+      -26
+    ],
+    "max": [
+      10.5,
+      6.65,
+      32.5
+    ],
+    "scale": 6.3,
+    "guardBand": {
+      "platformMinY": 0.16,
+      "trackMinY": -1.0299999999999998,
+      "outerWallLimitX": 10.32,
+      "platformHalfX": 7.15
+    }
+  },
+  "chartMeshNames": [
+    "PlatformFloor",
+    "WestWall",
+    "EastWall",
+    "CrownVault"
+  ],
+  "stationId": "02_zavodskaya",
+  "sourceNames": [
+    "sodium_-4",
+    "sodium_-3",
+    "sodium_-2",
+    "sodium_-1",
+    "sodium_0",
+    "sodium_1",
+    "sodium_2",
+    "sodium_3",
+    "sodium_4",
+    "cool_return_-1_-3",
+    "cool_return_1_-3",
+    "cool_return_-1_-1",
+    "cool_return_1_-1",
+    "cool_return_-1_1",
+    "cool_return_1_1",
+    "cool_return_-1_3",
+    "cool_return_1_3",
+    "arc",
+    "wet_pipe",
+    "work_lamp",
+    "booth",
+    "north",
+    "south",
+    "airlock"
+  ],
+  "regions": [
+    {
+      "id": "floor",
+      "meshName": "PlatformFloor",
+      "uMin": 0.00977,
+      "vMin": 0.09375,
+      "uMax": 0.2168,
+      "vMax": 0.90625
+    },
+    {
+      "id": "west",
+      "meshName": "WestWall",
+      "uMin": 0.23633,
+      "vMin": 0.09375,
+      "uMax": 0.30566,
+      "vMax": 0.90625
+    },
+    {
+      "id": "east",
+      "meshName": "EastWall",
+      "uMin": 0.3252,
+      "vMin": 0.09375,
+      "uMax": 0.39453,
+      "vMax": 0.90625
+    },
+    {
+      "id": "ceiling",
+      "meshName": "CrownVault",
+      "uMin": 0.41406,
+      "vMin": 0.09375,
+      "uMax": 0.58105,
+      "vMax": 0.90625
+    }
+  ],
+  "stats": {
+    "bvhTriangles": 103018,
+    "bvhNodes": 72723,
+    "validChartTexels": 445890,
+    "irradiance": {
+      "hdrScale": 2.678,
+      "maxVal": 2.5504,
+      "meanLum": 0.1927,
+      "nonZeroRatio": 1
+    },
+    "specular": {
+      "hdrScale": 2,
+      "maxVal": 1.1874,
+      "meanLum": 0.1065,
+      "nonZeroRatio": 0.9998
+    },
+    "probeMeanLum": 0.1865,
+    "probeMaxVal": 6,
+    "bakeTimeSeconds": 68.01
+  }
+}

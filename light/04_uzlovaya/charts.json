@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "generator": "scripts/bake_gi.mjs",
+  "encoding": "sqrt",
+  "atlasWidth": 1024,
+  "atlasHeight": 1024,
+  "samplesPerTexel": 64,
+  "bounces": 4,
+  "contactAoRadius": 0.65,
+  "irradianceScale": 4.599,
+  "specularScale": 2.019,
+  "sunDirection": [
+    0,
+    1,
+    0
+  ],
+  "files": {
+    "irradiance": "./light/04_uzlovaya/irradiance.webp",
+    "specular": "./light/04_uzlovaya/specular.webp",
+    "contactAo": "./light/04_uzlovaya/contact.bin.gz",
+    "probeVolume": "./light/04_uzlovaya/volume.bin.gz"
+  },
+  "probeVolume": {
+    "layout": "ambient_cube_6x",
+    "dims": [
+      32,
+      16,
+      64
+    ],
+    "texDims": [
+      192,
+      16,
+      64
+    ],
+    "min": [
+      -11,
+      -1.12,
+      -28
+    ],
+    "max": [
+      11,
+      9.2,
+      34.5
+    ],
+    "scale": 6.3,
+    "guardBand": {
+      "platformMinY": 0.16,
+      "trackMinY": -1,
+      "outerWallLimitX": 10.82,
+      "platformHalfX": 8
+    }
+  },
+  "chartMeshNames": [
+    "PlatformFloor",
+    "WestWall",
+    "EastWall",
+    "CrownVault",
+    "WreckDeck",
+    "BridgeDeck",
+    "Escalator-1",
+    "Escalator1"
+  ],
+  "stationId": "04_uzlovaya",
+  "sourceNames": [
+    "crimson_-1_-18",
+    "crimson_-1_-6",
+    "crimson_-1_6",
+    "crimson_-1_18",
+    "balustrade_-1",
+    "crimson_1_-18",
+    "crimson_1_-6",
+    "crimson_1_6",
+    "crimson_1_18",
+    "balustrade_1",
+    "tube_-6",
+    "tube_0",
+    "tube_6",
+    "cold_head",
+    "cold_end",
+    "control_room",
+    "gallery",
+    "entry",
+    "exit",
+    "airlock"
+  ],
+  "regions": [
+    {
+      "id": "floor",
+      "meshName": "PlatformFloor",
+      "uMin": 0.00977,
+      "vMin": 0.14453,
+      "uMax": 0.21289,
+      "vMax": 0.85547
+    },
+    {
+      "id": "west",
+      "meshName": "WestWall",
+      "uMin": 0.23242,
+      "vMin": 0.14453,
+      "uMax": 0.30566,
+      "vMax": 0.85547
+    },
+    {
+      "id": "east",
+      "meshName": "EastWall",
+      "uMin": 0.3252,
+      "vMin": 0.14453,
+      "uMax": 0.39844,
+      "vMax": 0.85547
+    },
+    {
+      "id": "ceiling",
+      "meshName": "CrownVault",
+      "uMin": 0.41797,
+      "vMin": 0.14453,
+      "uMax": 0.74316,
+      "vMax": 0.85547
+    },
+    {
+      "id": "wreck",
+      "meshName": "WreckDeck",
+      "uMin": 0.79752,
+      "vMin": 0.3046,
+      "uMax": 0.93099,
+      "vMax": 0.52352
+    },
+    {
+      "id": "bridge",
+      "meshName": "BridgeDeck",
+      "uMin": 0.76333,
+      "vMin": 0.64624,
+      "uMax": 0.96519,
+      "vMax": 0.69067
+    },
+    {
+      "id": "bridge",
+      "meshName": "Escalator-1",
+      "uMin": 0.76625,
+      "vMin": 0.69067,
+      "uMax": 0.81183,
+      "vMax": 0.77637
+    },
+    {
+      "id": "bridge",
+      "meshName": "Escalator1",
+      "uMin": 0.91669,
+      "vMin": 0.56055,
+      "uMax": 0.96227,
+      "vMax": 0.64624
+    }
+  ],
+  "stats": {
+    "bvhTriangles": 87232,
+    "bvhNodes": 59657,
+    "validChartTexels": 539656,
+    "irradiance": {
+      "hdrScale": 4.599,
+      "maxVal": 4.3795,
+      "meanLum": 0.0553,
+      "nonZeroRatio": 0.9974
+    },
+    "specular": {
+      "hdrScale": 2.019,
+      "maxVal": 1.9227,
+      "meanLum": 0.0294,
+      "nonZeroRatio": 0.9947
+    },
+    "probeMeanLum": 0.0701,
+    "probeMaxVal": 6,
+    "bakeTimeSeconds": 47.82
+  }
+}

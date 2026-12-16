@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "generator": "scripts/bake_gi.mjs",
+  "encoding": "sqrt",
+  "atlasWidth": 1024,
+  "atlasHeight": 1024,
+  "samplesPerTexel": 64,
+  "bounces": 4,
+  "contactAoRadius": 0.65,
+  "irradianceScale": 2.047,
+  "specularScale": 2,
+  "sunDirection": [
+    -0.21074684026593538,
+    0.9634141269299903,
+    -0.16558680306609208
+  ],
+  "files": {
+    "irradiance": "./light/03_parkovaya/irradiance.webp",
+    "specular": "./light/03_parkovaya/specular.webp",
+    "contactAo": "./light/03_parkovaya/contact.bin.gz",
+    "probeVolume": "./light/03_parkovaya/volume.bin.gz"
+  },
+  "probeVolume": {
+    "layout": "ambient_cube_6x",
+    "dims": [
+      32,
+      16,
+      64
+    ],
+    "texDims": [
+      192,
+      16,
+      64
+    ],
+    "min": [
+      -9.5,
+      -1.12,
+      -25
+    ],
+    "max": [
+      9.5,
+      8.65,
+      31.8
+    ],
+    "scale": 6.3,
+    "guardBand": {
+      "platformMinY": 0.16,
+      "trackMinY": -1,
+      "outerWallLimitX": 9.32,
+      "platformHalfX": 6
+    }
+  },
+  "chartMeshNames": [
+    "PlatformFloor",
+    "Ceiling",
+    "StationWall"
+  ],
+  "stationId": "03_parkovaya",
+  "sourceNames": [
+    "beacon",
+    "tentEast",
+    "tentWest",
+    "eastUV",
+    "westUV",
+    "north",
+    "exit",
+    "alert",
+    "decon_-1",
+    "garden_-3_-1",
+    "garden_-2_-1",
+    "garden_2_-1",
+    "garden_3_-1",
+    "decon_1",
+    "garden_-3_1",
+    "garden_-2_1",
+    "garden_2_1",
+    "garden_3_1"
+  ],
+  "regions": [
+    {
+      "id": "floor",
+      "meshName": "PlatformFloor",
+      "uMin": 0.00977,
+      "vMin": 0.18262,
+      "uMax": 0.16211,
+      "vMax": 0.81738
+    },
+    {
+      "id": "ceiling",
+      "meshName": "Ceiling",
+      "uMin": 0.41992,
+      "vMin": 0.18262,
+      "uMax": 0.49482,
+      "vMax": 0.81738
+    },
+    {
+      "id": "ceiling",
+      "meshName": "Ceiling",
+      "uMin": 0.5748,
+      "vMin": 0.18262,
+      "uMax": 0.66113,
+      "vMax": 0.81738
+    },
+    {
+      "id": "ceiling",
+      "meshName": "Ceiling",
+      "uMin": 0.49482,
+      "vMin": 0.18262,
+      "uMax": 0.5748,
+      "vMax": 0.40352
+    },
+    {
+      "id": "ceiling",
+      "meshName": "Ceiling",
+      "uMin": 0.49482,
+      "vMin": 0.57109,
+      "uMax": 0.5748,
+      "vMax": 0.81738
+    },
+    {
+      "id": "west",
+      "meshName": "StationWall",
+      "uMin": 0.18164,
+      "vMin": 0.18262,
+      "uMax": 0.28125,
+      "vMax": 0.81738
+    },
+    {
+      "id": "east",
+      "meshName": "StationWall",
+      "uMin": 0.30078,
+      "vMin": 0.18262,
+      "uMax": 0.40039,
+      "vMax": 0.81738
+    }
+  ],
+  "stats": {
+    "bvhTriangles": 114734,
+    "bvhNodes": 77771,
+    "validChartTexels": 391181,
+    "irradiance": {
+      "hdrScale": 2.047,
+      "maxVal": 1.9492,
+      "meanLum": 0.1474,
+      "nonZeroRatio": 0.9966
+    },
+    "specular": {
+      "hdrScale": 2,
+      "maxVal": 1.5145,
+      "meanLum": 0.0929,
+      "nonZeroRatio": 0.9958
+    },
+    "probeMeanLum": 0.2417,
+    "probeMaxVal": 6,
+    "bakeTimeSeconds": 81.6
+  }
+}
