@@ -7,7 +7,7 @@
   "samplesPerTexel": 64,
   "bounces": 4,
   "contactAoRadius": 0.65,
-  "irradianceScale": 2.678,
+  "irradianceScale": 2.677,
   "specularScale": 2,
   "sunDirection": [
     0,
@@ -118,23 +118,23 @@
     }
   ],
   "stats": {
-    "bvhTriangles": 103018,
-    "bvhNodes": 72723,
+    "bvhTriangles": 104118,
+    "bvhNodes": 73397,
     "validChartTexels": 445890,
     "irradiance": {
-      "hdrScale": 2.678,
-      "maxVal": 2.5504,
-      "meanLum": 0.1927,
+      "hdrScale": 2.677,
+      "maxVal": 2.5496,
+      "meanLum": 0.1926,
       "nonZeroRatio": 1
     },
     "specular": {
       "hdrScale": 2,
-      "maxVal": 1.1874,
-      "meanLum": 0.1065,
+      "maxVal": 1.1873,
+      "meanLum": 0.1064,
       "nonZeroRatio": 0.9998
     },
-    "probeMeanLum": 0.1865,
+    "probeMeanLum": 0.1864,
     "probeMaxVal": 6,
-    "bakeTimeSeconds": 68.01
+    "bakeTimeSeconds": 64.75
   }
 }

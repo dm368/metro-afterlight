@@ -51,17 +51,21 @@ The animation bank in shambler.glb is shared by all eight variants; material
 maps are likewise loaded only once per pool. The generator bakes finite-range 34-direction cavity shading into each mesh. The shared atlas contains face,
 canvas, skin and leather quadrants. Vertex colors carry the outfit pigments;
 a separate scalar attribute masks eye/throat/parasite signal lighting.
+The Phase 12 facial sculpt is one continuous surface per head, with asymmetric
+lids, contoured brow, bridge, cheeks and a recessed mouth. The dental and iris
+pigments are part of the shared atlas, not separate meshes. Bind-space head
+variants and direct-light compression apply only to the infected material.
 
 | File in infected/ | Role | Source | Licence | Tris | WebP maps |
 | --- | --- | --- | --- | ---: | --- |
-| shambler.glb | Civilian coat + shared clip bank | [Atelier](../../scripts/generate_infected.mjs) | Original, project-owned | 9,224 | Shared |
-| sprinter.glb | Ragged tracksuit | Atelier | Original, project-owned | 8,640 | Shared |
-| armored.glb | Helmeted transit worker | Atelier | Original, project-owned | 9,410 | Shared |
-| pouncer.glb | Hood and pale eyes | Atelier | Original, project-owned | 9,060 | Shared |
-| spitter.glb | Phosphorescent throat | Atelier | Original, project-owned | 9,984 | Shared |
-| screamer.glb | Red vocal folds | Atelier | Original, project-owned | 10,280 | Shared |
-| brute.glb | Heavy silhouette | Atelier | Original, project-owned | 12,540 | Shared |
-| titan.glb | Exposed face, fractured ballast shoulder and back | Atelier | Original, project-owned | 17,272 | Shared |
+| shambler.glb | Civilian coat + shared clip bank | [Atelier](../../scripts/generate_infected.mjs) | Original, project-owned | 9,100 | Shared |
+| sprinter.glb | Ragged tracksuit | Atelier | Original, project-owned | 9,132 | Shared |
+| armored.glb | Helmeted transit worker | Atelier | Original, project-owned | 9,844 | Shared |
+| pouncer.glb | Hood and pale eyes | Atelier | Original, project-owned | 9,552 | Shared |
+| spitter.glb | Phosphorescent throat | Atelier | Original, project-owned | 10,388 | Shared |
+| screamer.glb | Red vocal folds | Atelier | Original, project-owned | 9,980 | Shared |
+| brute.glb | Heavy silhouette | Atelier | Original, project-owned | 12,526 | Shared |
+| titan.glb | Exposed face, fractured ballast shoulder and back | Atelier | Original, project-owned | 16,926 | Shared |
 
 **Shared WebP maps** ([map source](../../scripts/generate_infected_maps.py)):
 patina.webp (1024 x 1024 sRGB), surface.webp (512 x 512 linear stain /
@@ -81,4 +85,32 @@ $env:NODE_PATH = (Resolve-Path ./qa-screenshots/rig-tools/node_modules).Path
 python scripts/generate_infected_maps.py
 node scripts/generate_infected.mjs
 node scripts/verify_infected_rigs.mjs
+```
+
+## Campaign 09 - co-op survivor
+
+| File | Role | Source | License | Triangles | Maps |
+| :--- | :--- | :--- | :--- | ---: | :--- |
+| [survivors/conductor.glb](survivors/conductor.glb) | Night-shift transit worker, 16 bones, 13 clips | [Original sculpt and animation](../../scripts/generate_survivor.mjs) | Original, project-owned | 11,480 | See below |
+
+The cowl, inset smoked lenses, pleated rail coat, gaiters, roll-top bag, markings and
+all motion are authored for Afterlight. No imported model, scans, external
+texture, motion capture or third-party animation license. The offline
+[atelier](../../scripts/skinnedAtelier.mjs) handles cavity shading, skinning
+and Meshopt packing for both character families. The survivor is a separate
+asset; it does not load the infected library. The four slot colours use a
+garment mask. Carried props reuse the original Campaign 03 art.
+
+[Procedural maps](../../scripts/generate_survivor_maps.py) under
+`survivors/`: canvas.webp (1024 × 1024 sRGB), grain.webp (512 × 512
+linear occlusion/roughness/wear) and weave.webp (512 × 512 tangent normal).
+The colour, weave and wear maps are shared by all three remote avatars.
+
+Optional regeneration with the Campaign 04 tools and `NODE_PATH` above:
+
+```powershell
+python scripts/generate_survivor_maps.py
+node scripts/generate_survivor.mjs
+node scripts/verify_09_survivor.mjs
+node scripts/generate_infected.mjs --check
 ```

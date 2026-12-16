@@ -3,56 +3,56 @@
     {
       "id": "shambler",
       "url": "./models/infected/shambler.glb",
-      "triangles": 9224,
+      "triangles": 9100,
       "source": "scripts/generate_infected.mjs",
       "origin": "original"
     },
     {
       "id": "sprinter",
       "url": "./models/infected/sprinter.glb",
-      "triangles": 8640,
+      "triangles": 9132,
       "source": "scripts/generate_infected.mjs",
       "origin": "original"
     },
     {
       "id": "armored",
       "url": "./models/infected/armored.glb",
-      "triangles": 9410,
+      "triangles": 9844,
       "source": "scripts/generate_infected.mjs",
       "origin": "original"
     },
     {
       "id": "pouncer",
       "url": "./models/infected/pouncer.glb",
-      "triangles": 9060,
+      "triangles": 9552,
       "source": "scripts/generate_infected.mjs",
       "origin": "original"
     },
     {
       "id": "spitter",
       "url": "./models/infected/spitter.glb",
-      "triangles": 9984,
+      "triangles": 10388,
       "source": "scripts/generate_infected.mjs",
       "origin": "original"
     },
     {
       "id": "screamer",
       "url": "./models/infected/screamer.glb",
-      "triangles": 10280,
+      "triangles": 9980,
       "source": "scripts/generate_infected.mjs",
       "origin": "original"
     },
     {
       "id": "brute",
       "url": "./models/infected/brute.glb",
-      "triangles": 12540,
+      "triangles": 12526,
       "source": "scripts/generate_infected.mjs",
       "origin": "original"
     },
     {
       "id": "titan",
       "url": "./models/infected/titan.glb",
-      "triangles": 17272,
+      "triangles": 16926,
       "source": "scripts/generate_infected.mjs",
       "origin": "original"
     }
@@ -87,6 +87,44 @@
     },
     {
       "url": "./models/infected/relief.webp",
+      "size": 512
+    }
+  ],
+  "survivors": [
+    {
+      "id": "conductor",
+      "url": "./models/survivors/conductor.glb",
+      "triangles": 11480,
+      "source": "scripts/generate_survivor.mjs",
+      "origin": "original",
+      "clips": {
+        "idle": 2.75,
+        "walk": 0.81,
+        "sprint": 0.57,
+        "crouch": 1.15,
+        "crouch_walk": 1.01,
+        "aim": 1.9,
+        "shoot": 0.23,
+        "reload": 1.65,
+        "melee": 0.65,
+        "downed": 2.1,
+        "crawl": 1.46,
+        "revive": 1.27,
+        "throw": 0.72
+      }
+    }
+  ],
+  "survivorSurfaces": [
+    {
+      "url": "./models/survivors/canvas.webp",
+      "size": 1024
+    },
+    {
+      "url": "./models/survivors/grain.webp",
+      "size": 512
+    },
+    {
+      "url": "./models/survivors/weave.webp",
       "size": 512
     }
   ]
